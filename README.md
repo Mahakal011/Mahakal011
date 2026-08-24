@@ -67,7 +67,7 @@ I am a **Software Developer**, I am expanding my knowledge in both back-end and 
 
 
 <!-- Github Stats -->
-<img src="https://media.giphy.com/media/iY8CRBdQXODJSCERIr/giphy.gif" width="35">&nbsp;***Github Stats***
+>&nbsp;***Github Stats***
 <br>
 <p align="center">
 <table align="center">

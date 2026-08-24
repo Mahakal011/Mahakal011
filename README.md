@@ -67,15 +67,10 @@ I am a **Software Developer**, I am expanding my knowledge in both back-end and 
 
 
 <!-- Github Stats -->
->&nbsp;***Github Stats***
 <br>
 <p align="center">
 <table align="center">
 <tr>
-<td width="50%" align="center">
-    <img src="https://github-readme-stats.vercel.app/api?username=Mahakal011&theme=nightowl&show_icons=true&count_private=true" />
-    <img src="https://github-readme-streak-stats.herokuapp.com/?user=Mahakal011&theme=nightowl&hide_border=false" alt="Sachin streak" />
-</td>
 <td width="50%" align="center">
     <img src="https://github-readme-stats.anuraghazra1.vercel.app/api/top-langs/?username=Mahakal011&theme=nightowl&hide_border=false&langs_count=10"/>
 </td>

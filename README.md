@@ -26,7 +26,7 @@
 
 Software developer with hands-on experience building production web apps for government and industry teams. I build clean, responsive React frontends, back them with Node.js / Spring Boot services, and have worked on AI-driven projects too.
 
-- 🏛️ Currently building the **GHCI Portal** frontend at **NeGD** (National e-Governance Division)
+- 🏛️ Currently building Full Stack Applications
 - 🎮 Shipped feature work and bug fixes on **EA Sports College Football** at Electronic Arts
 - 🤖 Worked across AI and software roles at CDAC, Edunet Foundation and Incrementors
 - 🎯 Looking for a frontend or full-stack role where I can ship real products

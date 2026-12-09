@@ -1,93 +1,68 @@
-<img src="https://github.com/AnderMendoza/AnderMendoza/raw/main/assets/line-neon.gif" width="100%">
-<h1><b>Hi there, I'm </b><a href="[https://github.com/berohanprabhakar]">Sachin</a> <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="30"></h1>
-<br>
-
-<img src = "https://github.com/7oSkaaa/7oSkaaa/blob/main/Images/about_me.gif?raw=true" width = 35>&nbsp;***About me***
-
-
-
-I am a **Software Developer**, I am expanding my knowledge in both back-end and front-end development. My goal is to strengthen my development skills and explore new technologies. I love to learn and build something new, creative and funny.
-- 📚 I’m currently learning ...
-  - *Java*
-  - *Spring boot*
-- 🚀 I’m eager to join new projects.
-- ✔ Feel free to ask me anything! I’m motivated to help others.
-- Outside tech, I enjoy socializing with friends, 🎮 playing video games, 🎵 listening to music and i love to create new things also.
-- 📫 Reach out to me at: <a href="happy123gsmhappy@gmail.com">happy123gsmhappy@gmail.com</a>
-<br>
-
-<br>
-
-<img src="https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif?cid=ecf05e47a0n3gi1bfqntqmob8g9aid1oyj2wr3ds3mg700bl&rid=giphy.gif" width ="30">&nbsp; 
-
-<img src="https://user-images.githubusercontent.com/74038190/212749447-bfb7e725-6987-49d9-ae85-2015e3e7cc41.gif">
-
-
-***Skills***
-###### Languages & Syntax:
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)&nbsp;
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)&nbsp;
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)&nbsp;
-
-
-###### Frontend Development:
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)&nbsp;
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)&nbsp;
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)&nbsp;
-
-###### Backend & Frameworks:
-![Spring](https://img.shields.io/badge/spring-%236DB33F.svg?style=for-the-badge&logo=spring&logoColor=white)&nbsp;
-![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)&nbsp;
-![Swagger](https://img.shields.io/badge/-Swagger-%23Clojure?style=for-the-badge&logo=swagger&logoColor=white)&nbsp;
-
-###### Deployment & Cloud Services:
-![Vercel](https://img.shields.io/badge/vercel-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)&nbsp;
-![Render](https://img.shields.io/badge/Render-%46E3B7.svg?style=for-the-badge&logo=render&logoColor=white)&nbsp;
-
-<!-- #### ML/DL -->
-
-###### Database Management:
-![MicrosoftSQLServer](https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=for-the-badge&logo=microsoft%20sql%20server&logoColor=white)&nbsp;
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)&nbsp;
-![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white)&nbsp;
-
-###### Development Tools:
-![Git](https://img.shields.io/badge/GIT-E44C30?style=for-the-badge&logo=git&logoColor=white)&nbsp;
-![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)&nbsp;
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)&nbsp;
-![Windows](https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white)&nbsp;
-
-###### Development Environments:
-![IntelliJ IDEA](https://img.shields.io/badge/IntelliJIDEA-000000.svg?style=for-the-badge&logo=intellij-idea&logoColor=white)&nbsp;
-![Visual Studio Code](https://img.shields.io/badge/Visual%20Studio%20Code-0078d7.svg?style=for-the-badge&logo=visual-studio-code&logoColor=white)&nbsp;
-![Visual Studio](https://img.shields.io/badge/Visual%20Studio-5C2D91.svg?style=for-the-badge&logo=visual-studio&logoColor=white)&nbsp;
-<br>
-<br>
-
-
-<!-- Github Stats -->
-<br>
 <p align="center">
-<table align="center">
-<tr>
-<td width="50%" align="center">
-    <img src="https://github-readme-stats.anuraghazra1.vercel.app/api/top-langs/?username=Mahakal011&theme=nightowl&hide_border=false&langs_count=10"/>
-</td>
-</tr>
-</table>
+  <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=mahakal011"><img src="https://www.gitskins.com/api/section/hero?username=mahakal011&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F94980891%3Fu%3Ddcd83fe58c194599f900e84f69d1dd2b4cce7661%26v%3D4" alt="mahakal011 hero visual" /></a>
 </p>
-<br>
 
-<!-- Visitor Counter -->
-<br>
-<div align="center">
-  <img src="https://visitor-badge.laobi.icu/badge?page_id=Mahakal011.Mahakal011&"  />
-</div>
+<p align="center"><b>SACHIN</b> · Frontend or full-stack engineer<br/><sub>Computer Science Engineering</sub></p>
 
-<br>
-<br>
+<p align="center"><a href="https://github.com/mahakal011">GitHub</a></p>
 
-<img src="https://github.com/AnderMendoza/AnderMendoza/raw/main/assets/line-neon.gif" width="100%">
+<details open>
+<summary><b>📌 Top projects</b></summary>
+<br/>
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/projects?username=mahakal011&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F94980891%3Fu%3Ddcd83fe58c194599f900e84f69d1dd2b4cce7661%26v%3D4" alt="mahakal011 projects visual" />
+</p>
+
+- [Disney_Hotstar_Clone](https://github.com/Mahakal011/Disney_Hotstar_Clone) · ★ 1 — Created with CodeSandbox
+- [Super-hero](https://github.com/Mahakal011/Super-hero) · ★ 1
+- [Quiz-App](https://github.com/Mahakal011/Quiz-App) · ★ 1 — interactive quiz tools for practice and testing. This project features a quiz app with multiplechoic
+- [React-Multi-Lingual-App](https://github.com/Mahakal011/React-Multi-Lingual-App) · ★ 0
+- [Bharat-Build](https://github.com/Mahakal011/Bharat-Build) · ★ 0
+- [Code-playground](https://github.com/Mahakal011/Code-playground) · ★ 0
+
+</details>
+
+<details>
+<summary><b>🧰 Stack</b></summary>
+<br/>
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stack?username=mahakal011&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F94980891%3Fu%3Ddcd83fe58c194599f900e84f69d1dd2b4cce7661%26v%3D4" alt="mahakal011 stack visual" />
+</p>
+
+</details>
+
+<details>
+<summary><b>📊 By the numbers</b></summary>
+<br/>
+
+<b>23</b> public repositories, <b>3</b> stars, <b>75</b> contributions in the last year, a longest streak of <b>3</b> days and <b>0</b> followers.
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stats?username=mahakal011&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F94980891%3Fu%3Ddcd83fe58c194599f900e84f69d1dd2b4cce7661%26v%3D4" alt="mahakal011 stats visual" />
+</p>
+
+</details>
+
+<details>
+<summary><b>🟩 Activity</b></summary>
+<br/>
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/heatmap?username=mahakal011&theme=neon" alt="mahakal011 contribution activity" />
+</p>
+
+</details>
+
+<details>
+<summary><b>👋 Say hello</b></summary>
+<br/>
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/social?username=mahakal011&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F94980891%3Fu%3Ddcd83fe58c194599f900e84f69d1dd2b4cce7661%26v%3D4" alt="mahakal011 social visual" />
+</p>
+
+</details>
+
+<p align="center"><sub>SACHIN · Everything hub generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=mahakal011">GitSkins</a></sub></p>
